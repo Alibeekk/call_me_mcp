@@ -1,0 +1,25 @@
+{
+  "telegram_bot_token": "<token from @BotFather, e.g. 123456789:AAH...>",
+  "telegram_chat_id": "<your numeric chat id: python server.py --get-chat-id>",
+
+  "telegram_api_id": "<optional: api_id from my.telegram.org>",
+  "telegram_api_hash": "<optional: api_hash from my.telegram.org>",
+  "telegram_call_target": "<optional: @your_main_username>",
+  "telegram_session": "<optional: path to session file without .session>",
+  "telegram_ring_seconds": 25,
+
+  "callmebot_user": "<optional: @telegram_username>",
+  "callmebot_lang": "en-GB-Standard-B",
+  "callmebot_repeat": 2,
+
+  "twilio_account_sid": "<optional: ACxxxxxxxx>",
+  "twilio_auth_token": "<optional>",
+  "twilio_from": "<optional: your Twilio number>",
+  "twilio_to": "<optional: your phone number>",
+  "twilio_voice_lang": "en-US",
+
+  "webhook_url": "<optional: https://... IFTTT / n8n / Home Assistant>",
+  "webhook_bearer_token": "<optional>",
+
+  "always_voice_call": false
+}
